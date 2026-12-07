@@ -196,3 +196,12 @@ review_log statuses, one root cause → several flags, link caveat) and ends wit
 at in CVAT, usual fix) for the rules present. Every rule in `RULES` has help text (unit test). Rendered from
 `demo rehearse --mode offline` and checked in headless Chrome; samples in `examples/demo_offline/report_*.html`.
 Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
+
+## Student final verification (2026-12-07)
+
+| Check | Command | Result |
+|---|---|---|
+| Unit tests | `python -m pytest -q` | **84 passed, 1 skipped** |
+| Offline rehearsal | `python -m dms_lab demo rehearse --mode offline` | **PASS** |
+
+Offline rehearsal wrote the run artifacts under `demo/runs/`; this is a synthetic fixture rehearsal and is not a live CVAT result.

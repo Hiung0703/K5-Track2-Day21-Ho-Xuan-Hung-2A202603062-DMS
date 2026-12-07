@@ -1,0 +1,12 @@
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 0}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
+  - {name: B_events, sample_n: 6, confirmed_errors: 0}
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+  - "After confirmed errors are zero under the group's before/after review policy."
+  - "Persistent flags are documented as false_positive in qc/review_log.csv."

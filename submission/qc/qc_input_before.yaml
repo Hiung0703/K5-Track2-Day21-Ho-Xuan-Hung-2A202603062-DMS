@@ -1,0 +1,12 @@
+layers:
+  - {name: A_state_frames, sample_n: 1440, confirmed_errors: 0}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 7}
+  - {name: B_events, sample_n: 7, confirmed_errors: 3}
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+  - "Before counts are based on the 10 issue IDs that disappeared from reports/after/issues.csv."
+  - "The group classified persistent after flags as false_positive according to qc/review_log.csv."
